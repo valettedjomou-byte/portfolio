@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Yimwo Maëva</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+    color:white;
+    padding:60px 10%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    margin-top:50px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+.hero img{
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    margin-top:20px;
+}
+
+section{
+    padding:70px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#2575fc;
+}
+
+.about p{
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project h3{
+    margin-bottom:10px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#222;
+    color:white;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">Maëva</div>
+
+        <div class="menu">
+            <a href="#about">À propos</a>
+            <a href="#skills">Compétences</a>
+            <a href="#projects">Projets</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <div class="hero-text">
+            <h1>Yimwo Maëva</h1>
+            <p>
+                Étudiante passionnée par l'informatique,
+                le design numérique et le développement web.
+                J'aime créer des projets modernes et apprendre
+                continuellement de nouvelles technologies.
+            </p>
+        </div>
+
+        <img src="c:\Users\MULTI-TECH Infos\Desktop\portefolio 3\photo.jpg.jpeg" alt="Photo de Yimwo Maëva">
+    </div>
+</header>
+
+<section id="about" class="about">
+    <h2>À propos de moi</h2>
+
+    <p>
+        Je suis Yimwo Maëva, une étudiante dynamique,
+        motivée et passionnée par les technologies numériques.
+        Mon objectif est de développer des compétences solides
+        dans le domaine du développement web, de la création
+        d'interfaces modernes et de la gestion de projets
+        informatiques. J'aime relever des défis et travailler
+        sur des projets qui me permettent d'apprendre et
+        d'évoluer continuellement.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Mes compétences</h2>
+
+    <div class="skills">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">Canva</div>
+        <div class="skill">Bureautique</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Mes projets</h2>
+
+    <div class="projects">
+
+        <div class="project">
+            <h3>Portfolio Personnel</h3>
+            <p>Création d'un site web moderne pour présenter mes compétences et réalisations.</p>
+        </div>
+
+        <div class="project">
+            <h3>Site Web Éducatif</h3>
+            <p>Développement d'un site destiné à présenter des informations académiques.</p>
+        </div>
+
+        <div class="project">
+            <h3>Projet Design</h3>
+            <p>Conception graphique de flyers, affiches et contenus numériques.</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+
+    <p>📧 Email : maevayimnobopda@email.com</p>
+    <p>📱 Téléphone : +237 652260896</p>
+    <p>📍 Cameroun</p>
+</section>
+
+<footer>
+    <p>© 2026 - Portfolio de Yimwo Maëva</p>
+</footer>
+
+</body>
+</html>
